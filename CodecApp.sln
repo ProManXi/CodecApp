@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodecApp", "CodecApp\CodecApp.csproj", "{C7FD76E2-3955-4880-AF11-6F924D8D06A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestCodecApp", "TestProject1\TestCodecApp.csproj", "{6AB7FFC8-6D3A-4830-AE8C-A5113C281EA1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C7FD76E2-3955-4880-AF11-6F924D8D06A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7FD76E2-3955-4880-AF11-6F924D8D06A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7FD76E2-3955-4880-AF11-6F924D8D06A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7FD76E2-3955-4880-AF11-6F924D8D06A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AB7FFC8-6D3A-4830-AE8C-A5113C281EA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AB7FFC8-6D3A-4830-AE8C-A5113C281EA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AB7FFC8-6D3A-4830-AE8C-A5113C281EA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AB7FFC8-6D3A-4830-AE8C-A5113C281EA1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C7FD76E2-3955-4880-AF11-6F924D8D06A0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{6AB7FFC8-6D3A-4830-AE8C-A5113C281EA1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DE98DE08-C67A-46C1-88D7-285C295789F3}
+	EndGlobalSection
+EndGlobal
